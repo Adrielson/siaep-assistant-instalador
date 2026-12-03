@@ -213,7 +213,7 @@
   <span class="plus" style="right:7%;top:134px" aria-hidden="true">+</span>
   <div class="wrap">
     <p class="kicker">Instale</p>
-    <p class="bigword">No seu navegador<span class="tag">grátis</span></p>
+    <p class="bigword">No seu navegador<span class="tag">versão Beta</span></p>
     <p class="lead">Escolha o navegador que você usa no computador. Leva menos de um minuto.</p>
     <div class="browsers">
       <div class="bcard" id="card-edge">
@@ -237,8 +237,8 @@
         <a class="pill green" id="btn-chrome" href="#" target="_blank" rel="noopener">Abrir na Chrome Web Store</a>
       </div>
       <div class="bcard" id="card-firefox">
-        <h3><small>Firefox 140 ou mais recente</small>Mozilla Firefox</h3>
-        <p>Arquivo assinado pela Mozilla.</p>
+        <h3><small id="firefox-tag">Firefox 140 ou mais recente</small>Mozilla Firefox</h3>
+        <p id="firefox-desc">Arquivo assinado pela Mozilla.</p>
         <ol>
           <li>Clique em <strong>Instalar no Firefox</strong>.</li>
           <li>No aviso do Firefox, clique em <strong>Continuar para instalação</strong>.</li>
@@ -326,7 +326,8 @@
     version: '0.13.2',
     edgeUrl: 'https://microsoftedge.microsoft.com/addons/detail/eeoafplkcpdghhaaeiohcnapahiglgip',
     chromeUrl: '', // preencher quando a Chrome Web Store aprovar
-    firefoxXpi: 'firefox/siaep-assistant.xpi'
+    firefoxXpi: 'firefox/siaep-assistant.xpi',
+    firefoxReady: false // true quando a versão com atualização automática (0.13.3+) estiver assinada e publicada aqui
   };
 
   (function () {
@@ -337,7 +338,16 @@
 
     $('version-top').textContent = 'versão ' + CONFIG.version;
     $('btn-edge').href = CONFIG.edgeUrl;
-    $('btn-firefox').href = CONFIG.firefoxXpi;
+    if (CONFIG.firefoxReady) {
+      $('btn-firefox').href = CONFIG.firefoxXpi;
+    } else {
+      var f = $('btn-firefox');
+      f.textContent = 'Em breve';
+      f.classList.add('off');
+      f.removeAttribute('href');
+      $('firefox-tag').textContent = 'Em análise na Mozilla';
+      $('firefox-desc').innerHTML = 'Aguardando a assinatura da Mozilla. Enquanto isso, use o <strong>Microsoft Edge</strong>, que já vem no Windows.';
+    }
     if (CONFIG.chromeUrl) {
       $('btn-chrome').href = CONFIG.chromeUrl;
     } else {
@@ -361,10 +371,14 @@
       note.textContent = 'Você está usando o Edge: na loja, clique em "Obter".';
       $('card-edge').classList.add('current');
     } else if (browser === 'firefox') {
-      cta.href = CONFIG.firefoxXpi;
-      cta.textContent = 'Instalar no Firefox';
-      note.textContent = 'Você está usando o Firefox: clique em "Continuar para instalação" e depois em "Adicionar".';
       $('card-firefox').classList.add('current');
+      if (CONFIG.firefoxReady) {
+        cta.href = CONFIG.firefoxXpi;
+        cta.textContent = 'Instalar no Firefox';
+        note.textContent = 'Você está usando o Firefox: clique em "Continuar para instalação" e depois em "Adicionar".';
+      } else {
+        note.textContent = 'A versão para Firefox está em análise na Mozilla. Enquanto isso, use o Microsoft Edge.';
+      }
     } else if (browser === 'chrome') {
       $('card-chrome').classList.add('current');
       if (CONFIG.chromeUrl) {
