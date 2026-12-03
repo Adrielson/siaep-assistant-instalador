@@ -4,6 +4,8 @@ Página pública (GitHub Pages) com as opções de instalação do SIAEP Assista
 
 Endereço: https://adrielson.github.io/siaep-assistant-instalador/
 
+Visual inspirado em pôsteres com meio-tom, granulado e formas geométricas, na cor verde do SIAEP Assistant. Fonte: Raleway (SIL Open Font License, `fonts/OFL-Raleway.txt`).
+
 Este repositório contém **apenas** a página, imagens com dados fictícios e o arquivo `.xpi` assinado pela Mozilla. O código-fonte da extensão fica em um repositório privado.
 
 ## Nova versão para Firefox

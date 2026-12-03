@@ -3,213 +3,320 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SIAEP Assistant — instalar no seu navegador</title>
-<meta name="description" content="Extensão para professores lançarem conteúdos, avaliações, notas e frequência no SIAEP-MA a partir de planilhas. Instale no Edge, Chrome ou Firefox.">
+<title>SIAEP Assistant — da planilha ao SIAEP</title>
+<meta name="description" content="Extensão gratuita para professores da rede estadual do MA lançarem conteúdos, avaliações, notas e frequência no SIAEP a partir de planilhas. Instale no Edge, Chrome ou Firefox.">
 <link rel="icon" href="img/favicon.png">
 <style>
+  @font-face { font-family: "Raleway"; font-weight: 400; font-display: swap; src: url(fonts/raleway-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Raleway"; font-weight: 600; font-display: swap; src: url(fonts/raleway-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Raleway"; font-weight: 800; font-display: swap; src: url(fonts/raleway-latin-800-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Raleway"; font-weight: 900; font-display: swap; src: url(fonts/raleway-latin-900-normal.woff2) format("woff2"); }
+
   :root {
-    --green: #1f8a5b; --green-dark: #166b46; --green-soft: #e8f5ee;
-    --ink: #1d2733; --muted: #5b6876; --line: #e3e8ee; --bg: #f6f8fa; --white: #fff;
-    --radius: 14px;
+    --green: #1f8a5b;      /* verde SIAEP Assistant */
+    --green-hi: #2fb377;   /* verde claro para fundos escuros */
+    --green-dk: #166b46;
+    --ink: #141a17;
+    --paper: #ecedea;
+    --muted: #4c5751;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { margin: 0; font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--ink); background: var(--white); }
-  a { color: var(--green-dark); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
-  header.top { border-bottom: 1px solid var(--line); background: var(--white); position: sticky; top: 0; z-index: 5; }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; }
-  .brand img { width: 30px; height: 30px; }
-  nav a { margin-left: 18px; color: var(--muted); text-decoration: none; font-size: 15px; }
-  nav a:hover { color: var(--green-dark); }
+  body { margin: 0; font: 17px/1.6 Raleway, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  /* granulado de papel */
+  body::after { content: ""; position: fixed; inset: 0; background: var(--grain); opacity: .16; pointer-events: none; z-index: 50; mix-blend-mode: multiply; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; position: relative; }
 
-  .hero { background: linear-gradient(180deg, var(--green-soft), var(--white)); padding: 56px 0 40px; }
-  .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
-  .hero h1 { font-size: 40px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.5px; }
-  .hero p.lead { font-size: 19px; color: var(--muted); margin: 0 0 26px; }
-  .cta { display: inline-flex; align-items: center; gap: 10px; background: var(--green); color: var(--white); text-decoration: none; font-weight: 600; font-size: 18px; padding: 14px 26px; border-radius: 10px; box-shadow: 0 6px 18px rgba(31,138,91,.25); }
-  .cta:hover { background: var(--green-dark); }
-  .cta.disabled { background: #9aa7b3; box-shadow: none; pointer-events: none; }
-  .cta-note { margin-top: 12px; font-size: 14px; color: var(--muted); }
-  .hero-shot { border-radius: var(--radius); box-shadow: 0 18px 40px rgba(29,39,51,.18); width: 100%; height: auto; border: 1px solid var(--line); }
-  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
-  .badges li { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; color: var(--muted); }
+  /* marca */
+  .logo { text-decoration: none; display: inline-block; line-height: .92; font-weight: 900; letter-spacing: .5px; text-transform: uppercase; }
+  .logo .a { display: block; color: var(--green); font-size: 22px; }
+  .logo .b { display: block; color: var(--ink); font-size: 26px; }
+  .on-dark .logo .b { color: #f2f3f0; }
+  .on-dark .logo .a { color: var(--green-hi); }
 
-  section { padding: 56px 0; }
-  section.alt { background: var(--bg); }
-  h2 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.3px; }
-  .sub { color: var(--muted); margin: 0 0 28px; }
+  /* cabeçalho */
+  header { padding: 30px 0 0; position: relative; z-index: 3; }
+  header .wrap { display: flex; align-items: center; gap: 56px; }
+  nav { display: flex; gap: 46px; flex: 1; }
+  nav a { text-decoration: none; font-size: 18px; color: #2b332f; }
+  nav a.on { font-weight: 800; }
+  nav a:hover { color: var(--green); }
+  .version { font-size: 14px; border-bottom: 1.5px solid var(--ink); padding: 0 0 4px 2px; min-width: 150px; text-align: right; color: var(--muted); }
 
-  .browsers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
-  .card.current { border-color: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
-  .card h3 { margin: 0 0 4px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
-  .tag { font-size: 12px; font-weight: 600; background: var(--green); color: var(--white); border-radius: 999px; padding: 2px 9px; }
-  .tag.wait { background: #c07a10; }
-  .card p { color: var(--muted); margin: 4px 0 14px; font-size: 15px; }
-  .card ol { margin: 0 0 18px; padding-left: 20px; font-size: 15px; }
-  .card ol li { margin-bottom: 4px; }
-  .card .btn { margin-top: auto; text-align: center; display: block; background: var(--green); color: var(--white); text-decoration: none; font-weight: 600; padding: 11px 14px; border-radius: 9px; }
-  .card .btn:hover { background: var(--green-dark); }
-  .card .btn.off { background: #c9d1d9; color: #4b5866; pointer-events: none; }
+  /* botões em pílula */
+  .pill { display: inline-block; background: var(--ink); color: var(--green-hi); font-weight: 800; text-transform: uppercase; letter-spacing: .5px; text-decoration: none; font-size: 18px; padding: 10px 26px; border-radius: 14px; border: 2px solid var(--ink); transition: transform .12s; }
+  .pill:hover { transform: translateY(-2px); }
+  .pill.green { background: var(--green); color: #fff; border-color: var(--green); }
+  .pill.off { background: #3a433e; border-color: #3a433e; color: #a9b3ad; pointer-events: none; }
 
-  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .feature { border-top: 3px solid var(--green); padding-top: 12px; }
-  .feature h3 { margin: 0 0 6px; font-size: 18px; }
-  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+  /* HERO */
+  .hero { position: relative; overflow: hidden; padding: 0 0 150px; min-height: 760px; }
+  .hero .grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 24px; align-items: center; margin-top: 64px; }
+  .hero h1 { margin: 0; text-transform: uppercase; line-height: .95; }
+  .hero h1 .l1 { display: block; font-weight: 900; font-size: 64px; letter-spacing: -1px; }
+  .hero h1 .l2 { display: block; font-weight: 900; font-size: 120px; color: var(--green); letter-spacing: -3px; margin-top: 6px; }
+  .hero p { max-width: 470px; font-size: 18px; margin: 26px 0 34px; color: #26302b; }
+  .hero .ctas { display: flex; gap: 22px; flex-wrap: wrap; }
+  .hero .note { margin-top: 16px; font-size: 15px; color: var(--muted); min-height: 24px; max-width: 470px; }
+  .shot { position: relative; z-index: 2; }
+  .shot .ht { height: auto; width: 100%; max-width: 460px; aspect-ratio: 620/650; object-fit: cover; display: block; margin-left: auto; box-shadow: 0 30px 60px rgba(0,0,0,.18); }
+  .shot .panel { position: absolute; left: 0; bottom: -64px; width: 80%; height: auto; border-radius: 10px; box-shadow: 0 26px 50px rgba(0,0,0,.38); border: 1px solid #c9cfcb; }
+  .band { position: absolute; right: 0; bottom: 0; width: 78%; height: 58%; z-index: 0; }
+  .net { position: absolute; z-index: 1; pointer-events: none; }
+  .striped { position: absolute; left: -90px; bottom: -150px; width: 300px; height: 300px; z-index: 1; }
+  .dots { position: absolute; z-index: 3; }
 
-  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  /* INSTALAR — seção escura "convite" */
+  .invite { background: var(--ink); color: #f2f3f0; position: relative; overflow: hidden; padding: 100px 0 110px; }
+  .invite::before { content: ""; position: absolute; inset: 0; background: var(--grain); opacity: .35; mix-blend-mode: screen; pointer-events: none; }
+  .invite .frame { border: 14px solid var(--green); position: absolute; inset: 22px; pointer-events: none; }
+  .kicker { display: flex; align-items: center; justify-content: center; gap: 22px; text-transform: uppercase; font-weight: 600; letter-spacing: 3px; font-size: 40px; margin: 0; }
+  .kicker::before, .kicker::after { content: ""; width: 70px; height: 3px; background: #f2f3f0; }
+  .bigword { text-align: center; text-transform: uppercase; font-weight: 900; font-size: 92px; line-height: 1; color: var(--green-hi); margin: 10px 0 0; letter-spacing: -2px; position: relative; }
+  .bigword .tag { position: absolute; top: -14px; left: 50%; transform: translateX(60px) rotate(-4deg); background: #f2f3f0; color: var(--green-dk); font-size: 20px; letter-spacing: 1px; padding: 3px 12px; }
+  .plus { position: absolute; color: #f2f3f0; font-size: 56px; font-weight: 900; line-height: .7; }
+  .plus.g { color: var(--green-hi); }
+  .invite .lead { text-align: center; max-width: 620px; margin: 22px auto 50px; color: #c9d0cc; }
+  .browsers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; position: relative; z-index: 1; }
+  .bcard { border: 2px solid #3a433e; border-radius: 16px; padding: 26px 24px 24px; display: flex; flex-direction: column; background: rgba(255,255,255,.02); }
+  .bcard.current { border-color: var(--green-hi); box-shadow: 0 0 0 4px rgba(47,179,119,.18); }
+  .bcard h3 { margin: 0; text-transform: uppercase; font-weight: 900; font-size: 26px; line-height: 1.05; }
+  .bcard h3 small { display: block; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: var(--green-hi); margin-bottom: 6px; }
+  .bcard p { color: #b9c2bd; font-size: 15px; margin: 10px 0 14px; }
+  .bcard ol { margin: 0 0 22px; padding-left: 20px; font-size: 15px; color: #e3e7e4; }
+  .bcard ol li { margin-bottom: 3px; }
+  .bcard .pill { margin-top: auto; text-align: center; font-size: 16px; }
+  .facts { display: flex; justify-content: center; gap: 34px; margin-top: 46px; text-transform: uppercase; font-weight: 800; letter-spacing: 1px; font-size: 17px; flex-wrap: wrap; position: relative; z-index: 1; }
+  .facts span + span { border-left: 3px solid var(--green-hi); padding-left: 34px; }
+
+  /* RECURSOS */
+  .features { position: relative; overflow: hidden; padding: 90px 0 80px; }
+  .features .topline { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; position: relative; z-index: 2; }
+  .features .contact { text-align: right; font-size: 16px; }
+  .features .contact strong { color: var(--green); text-transform: uppercase; letter-spacing: 1px; font-weight: 900; display: block; }
+  .h2 { text-transform: uppercase; font-weight: 900; line-height: .98; margin: 40px 0 0; letter-spacing: -1px; position: relative; z-index: 2; }
+  .h2 .k { display: block; font-size: 60px; color: var(--ink); }
+  .h2 .g { display: block; font-size: 60px; color: var(--green); }
+  .sub { max-width: 560px; color: #33403a; margin: 18px 0 44px; position: relative; z-index: 2; }
+  .fgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; position: relative; z-index: 2; }
+  .f { border-top: 4px solid var(--ink); padding-top: 14px; }
+  .f .n { font-weight: 900; font-size: 46px; color: var(--green); line-height: 1; }
+  .f h3 { text-transform: uppercase; font-weight: 900; font-size: 21px; margin: 8px 0 6px; }
+  .f p { margin: 0; font-size: 15.5px; color: #33403a; }
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; margin-top: 64px; position: relative; z-index: 2; }
   .gallery figure { margin: 0; }
-  .gallery img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
-  .gallery figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+  .gallery img { width: 100%; height: auto; display: block; border: 2px solid var(--ink); border-radius: 6px; }
+  .gallery figcaption { font-size: 15px; margin-top: 8px; color: #33403a; }
+  .gallery figcaption b { color: var(--green); text-transform: uppercase; font-weight: 900; letter-spacing: .5px; }
 
-  .steps { counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 0; list-style: none; }
-  .steps li { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 20px 18px 62px; position: relative; font-size: 15px; }
-  .steps li::before { counter-increment: s; content: counter(s); position: absolute; left: 18px; top: 18px; width: 30px; height: 30px; border-radius: 50%; background: var(--green); color: var(--white); font-weight: 700; display: grid; place-items: center; }
-  .steps .t { display: block; margin-bottom: 4px; font-size: 16px; font-weight: 700; }
+  /* PRIMEIROS PASSOS */
+  .steps-sec { background: #e0e4df; padding: 80px 0; position: relative; overflow: hidden; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; list-style: none; padding: 0; margin: 40px 0 0; position: relative; z-index: 1; }
+  .steps li { background: var(--paper); border: 2px solid var(--ink); border-radius: 16px; padding: 24px; font-size: 16px; }
+  .steps .num { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--green); color: #fff; font-weight: 900; font-size: 22px; margin-bottom: 12px; }
+  .steps .t { display: block; text-transform: uppercase; font-weight: 900; font-size: 20px; margin-bottom: 6px; }
 
-  .trust { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; padding: 0; list-style: none; }
-  .trust li { padding-left: 28px; position: relative; }
-  .trust li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+  /* SEGURANÇA */
+  .trust { background: var(--green); color: #fff; padding: 80px 0; position: relative; overflow: hidden; }
+  .trust::before { content: ""; position: absolute; inset: 0; background: var(--grain); opacity: .28; mix-blend-mode: multiply; pointer-events: none; }
+  .trust .h2 .k { color: #fff; }
+  .trust .h2 .g { color: var(--ink); }
+  .tlist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 48px; list-style: none; padding: 0; margin: 36px 0 30px; position: relative; z-index: 1; font-size: 17px; }
+  .tlist li { padding-left: 34px; position: relative; }
+  .tlist li::before { content: "+"; position: absolute; left: 0; top: -6px; font-weight: 900; font-size: 30px; color: var(--ink); }
+  .trust a.pill { position: relative; z-index: 1; }
 
-  .notice { background: #fff8e6; border: 1px solid #f1d58a; border-radius: 10px; padding: 12px 16px; font-size: 15px; margin-top: 18px; display: none; }
-  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer { background: var(--ink); color: #b9c2bd; padding: 34px 0; font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  footer a { color: var(--green-hi); }
 
-  @media (max-width: 860px) {
-    .hero .wrap, .browsers, .features, .gallery, .steps, .trust { grid-template-columns: 1fr; }
-    .hero h1 { font-size: 32px; }
-    nav { display: none; }
+  .mobile-notice { display: none; background: #fff7e0; border: 2px solid var(--ink); border-radius: 12px; padding: 12px 16px; margin-top: 18px; font-size: 15px; max-width: 470px; }
+
+  @media (max-width: 980px) {
+    nav, .version { display: none; }
+    .hero { padding: 0 0 120px; min-height: 0; }
+    .hero .grid, .browsers, .fgrid, .gallery, .steps, .tlist { grid-template-columns: 1fr; }
+    .hero .grid { margin-top: 36px; }
+    .hero h1 .l1 { font-size: 40px; }
+    .hero h1 .l2 { font-size: 62px; letter-spacing: -1px; }
+    .band, .hero .dots, .hero .striped { display: none; }
+    .shot { margin-top: 30px; }
+    .shot .panel { left: 0; bottom: -30px; }
+    .bigword { font-size: 52px; }
+    .bigword .tag { display: none; }
+    .kicker { font-size: 26px; }
+    .h2 .k, .h2 .g { font-size: 40px; }
+    .features .topline { flex-direction: column; }
+    .features .contact { text-align: left; }
+    .net, .plus { display: none; }
+    .facts span + span { border-left: 0; padding-left: 0; }
   }
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#"><img src="img/logo.png" alt=""> SIAEP Assistant</a>
-    <nav>
-      <a href="#instalar">Instalar</a>
-      <a href="#recursos">Recursos</a>
-      <a href="#depois">Primeiros passos</a>
-      <a href="privacidade.html">Privacidade</a>
-    </nav>
-  </div>
-</header>
+<!-- HERO -->
+<div class="hero" id="inicio">
+  <svg class="band" viewBox="0 0 900 460" preserveAspectRatio="none" aria-hidden="true"><path d="M0 460 C 210 380 330 330 520 300 C 700 270 800 160 900 0 L900 460 Z" fill="#141a17"/></svg>
+  <svg class="net" style="left:43%;top:46%;width:300px;height:420px" viewBox="0 0 340 470" aria-hidden="true" fill="none" stroke="#141a17" stroke-width="1.4">
+    <path d="M10 130 L150 160 L330 40 M150 160 L250 230 L340 205 M150 160 L120 360 L20 450 M250 230 L200 400 L120 360 M250 230 L330 350 L200 400 M120 360 L170 468 M60 260 L150 160 M60 260 L120 360 M60 260 L250 230"/>
+  </svg>
+  <svg class="striped" viewBox="0 0 330 330" aria-hidden="true">
+    <circle cx="165" cy="190" r="130" fill="#1f8a5b"/>
+    <g stroke="#141a17" stroke-width="1.6">
+      <line x1="0" y1="330" x2="190" y2="0"/><line x1="18" y1="330" x2="208" y2="0"/><line x1="36" y1="330" x2="226" y2="0"/><line x1="54" y1="330" x2="244" y2="0"/><line x1="72" y1="330" x2="262" y2="0"/><line x1="90" y1="330" x2="280" y2="0"/><line x1="108" y1="330" x2="298" y2="0"/><line x1="126" y1="330" x2="316" y2="0"/><line x1="144" y1="330" x2="334" y2="0"/><line x1="162" y1="330" x2="352" y2="0"/><line x1="180" y1="330" x2="370" y2="0"/><line x1="198" y1="330" x2="388" y2="0"/>
+    </g>
+  </svg>
+  <svg class="dots" style="right:4%;bottom:40px;width:200px;height:150px" viewBox="0 0 200 150" aria-hidden="true" fill="#2fb377">
+    <circle cx="180" cy="10" r="7"/><circle cx="150" cy="25" r="7"/><circle cx="185" cy="45" r="7"/><circle cx="120" cy="42" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="92" cy="60" r="7"/><circle cx="130" cy="72" r="7"/><circle cx="190" cy="80" r="7"/><circle cx="62" cy="78" r="7"/><circle cx="102" cy="92" r="7"/><circle cx="150" cy="100" r="7"/><circle cx="30" cy="96" r="7"/><circle cx="74" cy="112" r="7"/><circle cx="40" cy="132" r="7"/>
+  </svg>
 
-<div class="hero">
-  <div class="wrap">
-    <div>
-      <ul class="badges"><li>Gratuito</li><li>Para professores da rede estadual do MA</li><li>Nada sai do seu navegador</li></ul>
-      <h1>Lance conteúdos, avaliações, notas e frequência no SIAEP a partir de planilhas</h1>
-      <p class="lead">O SIAEP Assistant confere a planilha, mostra uma simulação do que vai ser gravado e só lança depois da sua confirmação.</p>
-      <a id="main-cta" class="cta" href="#instalar">Instalar</a>
-      <div id="main-note" class="cta-note">Escolha o seu navegador abaixo.</div>
-      <div id="mobile-notice" class="notice">A extensão funciona no <strong>computador</strong> (Windows, Mac ou Linux). Abra esta página no computador para instalar.</div>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#inicio"><span class="a">SIAEP</span><span class="b">Assistant</span></a>
+      <nav>
+        <a class="on" href="#inicio">Início</a>
+        <a href="#instalar">Instalar</a>
+        <a href="#recursos">Recursos</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+      <div class="version" id="version-top"></div>
     </div>
-    <img class="hero-shot" src="img/02-conteudos-plano-simulacao.jpg" alt="Painel do SIAEP Assistant mostrando o plano de aulas com datas e horários e a simulação concluída" width="1280" height="800">
+  </header>
+
+  <div class="wrap grid">
+    <div style="position:relative;z-index:2">
+      <h1><span class="l1">Da planilha</span><span class="l2">ao SIAEP.</span></h1>
+      <p>Conteúdos, avaliações, notas e frequência lançados a partir das suas planilhas. A extensão confere tudo, mostra uma simulação e só grava depois da sua confirmação.</p>
+      <div class="ctas">
+        <a class="pill" id="main-cta" href="#instalar">Instalar</a>
+        <a class="pill" href="#recursos">Como funciona</a>
+      </div>
+      <div class="note" id="main-note"></div>
+      <div class="mobile-notice" id="mobile-notice">A extensão funciona no <strong>computador</strong> (Windows, Mac ou Linux). Abra esta página no computador para instalar.</div>
+    </div>
+    <div class="shot">
+      <img class="ht" src="img/halftone.jpg" alt="" width="620" height="650">
+      <img class="panel" src="img/painel.png" alt="Painel do SIAEP Assistant com o plano de aulas e a simulação concluída" width="720" height="641">
+    </div>
   </div>
 </div>
 
-<section id="instalar">
+<!-- INSTALAR -->
+<section class="invite on-dark" id="instalar">
+  <div class="frame" aria-hidden="true"></div>
+  <span class="plus" style="left:9%;top:84px" aria-hidden="true">+</span>
+  <span class="plus g" style="left:12%;top:134px" aria-hidden="true">+</span>
+  <span class="plus g" style="right:10%;top:84px" aria-hidden="true">+</span>
+  <span class="plus" style="right:7%;top:134px" aria-hidden="true">+</span>
   <div class="wrap">
-    <h2>Instalar</h2>
-    <p class="sub">Funciona no Microsoft Edge, no Google Chrome e no Mozilla Firefox, no computador.</p>
+    <p class="kicker">Instale</p>
+    <p class="bigword">No seu navegador<span class="tag">grátis</span></p>
+    <p class="lead">Escolha o navegador que você usa no computador. Leva menos de um minuto.</p>
     <div class="browsers">
-      <div class="card" id="card-edge">
-        <h3>Microsoft Edge <span class="tag">Recomendado</span></h3>
+      <div class="bcard" id="card-edge">
+        <h3><small>Recomendado</small>Microsoft Edge</h3>
         <p>Já vem instalado no Windows. Atualiza sozinho.</p>
         <ol>
           <li>Clique em <strong>Abrir na loja do Edge</strong>.</li>
           <li>Na loja, clique em <strong>Obter</strong>.</li>
           <li>Confirme em <strong>Adicionar extensão</strong>.</li>
         </ol>
-        <a class="btn" id="btn-edge" href="#" target="_blank" rel="noopener">Abrir na loja do Edge</a>
+        <a class="pill green" id="btn-edge" href="#" target="_blank" rel="noopener">Abrir na loja do Edge</a>
       </div>
-      <div class="card" id="card-chrome">
-        <h3>Google Chrome <span class="tag" id="chrome-tag">Recomendado</span></h3>
-        <p id="chrome-desc">Atualiza sozinho. Também serve para Brave e Opera.</p>
+      <div class="bcard" id="card-chrome">
+        <h3><small id="chrome-tag">Atualiza sozinho</small>Google Chrome</h3>
+        <p id="chrome-desc">Também serve para Brave e Opera.</p>
         <ol>
           <li>Clique em <strong>Abrir na Chrome Web Store</strong>.</li>
           <li>Clique em <strong>Usar no Chrome</strong>.</li>
           <li>Confirme em <strong>Adicionar extensão</strong>.</li>
         </ol>
-        <a class="btn" id="btn-chrome" href="#" target="_blank" rel="noopener">Abrir na Chrome Web Store</a>
+        <a class="pill green" id="btn-chrome" href="#" target="_blank" rel="noopener">Abrir na Chrome Web Store</a>
       </div>
-      <div class="card" id="card-firefox">
-        <h3>Mozilla Firefox</h3>
-        <p>Requer Firefox 140 ou mais recente. Arquivo assinado pela Mozilla.</p>
+      <div class="bcard" id="card-firefox">
+        <h3><small>Firefox 140 ou mais recente</small>Mozilla Firefox</h3>
+        <p>Arquivo assinado pela Mozilla.</p>
         <ol>
           <li>Clique em <strong>Instalar no Firefox</strong>.</li>
           <li>No aviso do Firefox, clique em <strong>Continuar para instalação</strong>.</li>
           <li>Clique em <strong>Adicionar</strong>.</li>
         </ol>
-        <a class="btn" id="btn-firefox" href="firefox/siaep-assistant.xpi">Instalar no Firefox</a>
+        <a class="pill green" id="btn-firefox" href="firefox/siaep-assistant.xpi">Instalar no Firefox</a>
       </div>
     </div>
-    <p class="cta-note" id="version-note"></p>
+    <div class="facts"><span>Gratuito</span><span>Sem senhas</span><span>Nada sai do seu navegador</span></div>
   </div>
 </section>
 
-<section id="recursos" class="alt">
+<!-- RECURSOS -->
+<section class="features" id="recursos">
+  <svg class="net" style="left:-30px;top:20px;width:520px;height:300px" viewBox="0 0 520 300" aria-hidden="true" fill="none" stroke="#141a17" stroke-width="1.2" opacity=".5">
+    <path d="M0 40 L160 90 L320 10 M160 90 L260 170 L520 120 M160 90 L60 230 L0 300 M260 170 L200 300 M60 230 L260 170 M320 10 L380 120 L260 170"/>
+  </svg>
+  <svg class="striped" style="left:auto;right:-90px;bottom:auto;top:150px;width:260px;height:260px" viewBox="0 0 330 330" aria-hidden="true">
+    <circle cx="165" cy="165" r="130" fill="#1f8a5b"/>
+  </svg>
   <div class="wrap">
-    <h2>O que ele faz</h2>
-    <p class="sub">Um painel aparece nas telas do diário do SIAEP e faz, a partir da sua planilha, o que hoje é digitado um a um.</p>
-    <div class="features">
-      <div class="feature"><h3>Conteúdos</h3><p>Distribui as aulas pelos horários da turma, pula feriados e horários ocupados e não duplica aulas já cadastradas. Exclusão em massa com confirmação.</p></div>
-      <div class="feature"><h3>Avaliações</h3><p>Cadastra as avaliações do período (com a recuperação gerada pelo SIAEP) e desativa avaliações em massa.</p></div>
-      <div class="feature"><h3>Notas</h3><p>Associa as colunas da planilha às avaliações do SIAEP, confere aluno por aluno e lança na ordem certa.</p></div>
-      <div class="feature"><h3>Frequência</h3><p>Gera a planilha do mês com uma coluna por aula e os motivos de falta, e depois lança aula por aula.</p></div>
+    <div class="topline">
+      <a class="logo" href="#inicio"><span class="a">SIAEP</span><span class="b">Assistant</span></a>
+      <div class="contact"><strong>Funciona em:</strong>Aulas · Avaliações · Notas · Frequência<br>telas do diário do SIAEP-MA</div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Veja como fica</h2>
-    <p class="sub">Imagens com turma e alunos fictícios.</p>
+    <h2 class="h2"><span class="k">O que ele faz</span><span class="g">por você</span></h2>
+    <p class="sub">Um painel aparece nas telas do diário e faz, a partir da sua planilha, o que hoje é digitado um a um.</p>
+    <div class="fgrid">
+      <div class="f"><div class="n">01</div><h3>Conteúdos</h3><p>Distribui as aulas pelos horários da turma, pula feriados e horários ocupados e não duplica aulas já cadastradas. Exclusão em massa com confirmação.</p></div>
+      <div class="f"><div class="n">02</div><h3>Avaliações</h3><p>Cadastra as avaliações do período, com a recuperação gerada pelo SIAEP, e desativa avaliações em massa.</p></div>
+      <div class="f"><div class="n">03</div><h3>Notas</h3><p>Associa as colunas da planilha às avaliações, confere aluno por aluno e lança na ordem certa.</p></div>
+      <div class="f"><div class="n">04</div><h3>Frequência</h3><p>Gera a planilha do mês com uma coluna por aula e os motivos de falta, e lança aula por aula.</p></div>
+    </div>
     <div class="gallery">
-      <figure><img src="img/01-conteudos-previa-validacao.jpg" alt="Prévia da planilha de conteúdos com erros e avisos por linha" width="1280" height="800"><figcaption>A planilha é conferida antes de qualquer lançamento.</figcaption></figure>
-      <figure><img src="img/02-conteudos-plano-simulacao.jpg" alt="Plano de aulas com data e horário calculados e simulação" width="1280" height="800"><figcaption>Datas e horários calculados pela grade da turma, com simulação.</figcaption></figure>
-      <figure><img src="img/03-notas-plano.jpg" alt="Plano de lançamento de notas por avaliação" width="1280" height="800"><figcaption>Notas conferidas aluno por aluno, avaliação antes da recuperação.</figcaption></figure>
-      <figure><img src="img/04-frequencia-plano.jpg" alt="Plano de lançamento de frequência por aula" width="1280" height="800"><figcaption>Frequência lançada aula por aula, a partir da planilha gerada.</figcaption></figure>
+      <figure><img src="img/01-conteudos-previa-validacao.jpg" alt="Prévia da planilha de conteúdos com erros e avisos por linha" width="1280" height="800"><figcaption><b>Confere</b> a planilha antes de qualquer lançamento.</figcaption></figure>
+      <figure><img src="img/02-conteudos-plano-simulacao.jpg" alt="Plano de aulas com data e horário calculados e simulação" width="1280" height="800"><figcaption><b>Simula</b> datas e horários pela grade da turma.</figcaption></figure>
+      <figure><img src="img/03-notas-plano.jpg" alt="Plano de lançamento de notas por avaliação" width="1280" height="800"><figcaption><b>Lança notas</b> aluno por aluno, avaliação antes da recuperação.</figcaption></figure>
+      <figure><img src="img/04-frequencia-plano.jpg" alt="Plano de lançamento de frequência por aula" width="1280" height="800"><figcaption><b>Lança a frequência</b> aula por aula, a partir da planilha gerada.</figcaption></figure>
     </div>
+    <p class="sub" style="margin:18px 0 0;font-size:14px">Imagens com turma e alunos fictícios.</p>
   </div>
 </section>
 
-<section id="depois" class="alt">
+<!-- PRIMEIROS PASSOS -->
+<section class="steps-sec" id="depois">
+  <svg class="dots" style="right:5%;top:40px;width:160px;height:120px" viewBox="0 0 200 150" aria-hidden="true" fill="#1f8a5b">
+    <circle cx="180" cy="10" r="7"/><circle cx="150" cy="25" r="7"/><circle cx="120" cy="42" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="92" cy="60" r="7"/><circle cx="130" cy="72" r="7"/><circle cx="62" cy="78" r="7"/><circle cx="102" cy="92" r="7"/><circle cx="30" cy="96" r="7"/>
+  </svg>
   <div class="wrap">
-    <h2>Depois de instalar</h2>
-    <p class="sub">Não precisa configurar nada.</p>
+    <h2 class="h2" style="margin-top:0"><span class="k">Depois de</span><span class="g">instalar</span></h2>
     <ol class="steps">
-      <li><span class="t">Entre no SIAEP</span>Faça login normalmente e abra o diário da turma (Área do Professor → Aulas, Avaliações, Notas ou Frequência).</li>
-      <li><span class="t">Use o painel</span>O painel aparece no canto da tela. Baixe o modelo de planilha, preencha e importe. Comece sempre pela <strong>Simulação</strong>.</li>
-      <li><span class="t">Painel não apareceu?</span>Recarregue a página. No Firefox, clique no ícone de quebra-cabeça 🧩 → SIAEP Assistant → <strong>Sempre permitir neste site</strong>. O ícone da extensão mostra ou esconde o painel.</li>
+      <li><span class="num">1</span><span class="t">Entre no SIAEP</span>Faça login normalmente e abra o diário da turma: Área do Professor → Aulas, Avaliações, Notas ou Frequência.</li>
+      <li><span class="num">2</span><span class="t">Use o painel</span>O painel aparece no canto da tela. Baixe o modelo de planilha, preencha e importe. Comece sempre pela <strong>Simulação</strong>.</li>
+      <li><span class="num">3</span><span class="t">Não apareceu?</span>Recarregue a página. No Firefox: ícone de quebra-cabeça 🧩 → SIAEP Assistant → <strong>Sempre permitir neste site</strong>. O ícone da extensão mostra ou esconde o painel.</li>
     </ol>
   </div>
 </section>
 
-<section>
+<!-- SEGURANÇA -->
+<section class="trust">
   <div class="wrap">
-    <h2>Segurança e privacidade</h2>
-    <p class="sub">Feito para não errar em silêncio e para não expor dados de alunos.</p>
-    <ul class="trust">
+    <h2 class="h2" style="margin-top:0"><span class="k">Seguro</span><span class="g">e privado</span></h2>
+    <ul class="tlist">
       <li>Funciona só nas páginas do diário do SIAEP, com o seu próprio login.</li>
       <li>Não pede nem guarda senhas.</li>
       <li>Nenhum dado é enviado para fora do seu navegador.</li>
       <li>Simulação antes de lançar e confirmação antes de gravar.</li>
-      <li>Confere cada gravação depois de salvar; em caso de dúvida, pausa e não repete sozinho.</li>
+      <li>Confere cada gravação; em caso de dúvida, pausa e não repete sozinho.</li>
       <li>Alunos identificados pelo código do SIAEP, nunca pela posição na lista.</li>
     </ul>
-    <p style="margin-top:22px"><a href="privacidade.html">Ler a política de privacidade completa</a></p>
+    <a class="pill" href="privacidade.html">Política de privacidade</a>
   </div>
 </section>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
-    <span>SIAEP Assistant · extensão independente, sem vínculo oficial com a SEDUC-MA.</span>
-    <span><a href="privacidade.html">Privacidade</a></span>
+    <a class="logo" href="#inicio"><span class="a">SIAEP</span><span class="b">Assistant</span></a>
+    <span>Extensão independente, sem vínculo oficial com a SEDUC-MA · <a href="privacidade.html">Privacidade</a></span>
   </div>
 </footer>
 
@@ -223,53 +330,49 @@
   };
 
   (function () {
+    var $ = function (id) { return document.getElementById(id); };
     var ua = navigator.userAgent;
     var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua);
     var browser = /Firefox\//.test(ua) ? 'firefox' : /Edg\//.test(ua) ? 'edge' : /Chrome\//.test(ua) ? 'chrome' : 'other';
 
-    document.getElementById('btn-edge').href = CONFIG.edgeUrl;
-    document.getElementById('btn-firefox').href = CONFIG.firefoxXpi;
-    var chromeBtn = document.getElementById('btn-chrome');
+    $('version-top').textContent = 'versão ' + CONFIG.version;
+    $('btn-edge').href = CONFIG.edgeUrl;
+    $('btn-firefox').href = CONFIG.firefoxXpi;
     if (CONFIG.chromeUrl) {
-      chromeBtn.href = CONFIG.chromeUrl;
+      $('btn-chrome').href = CONFIG.chromeUrl;
     } else {
-      chromeBtn.textContent = 'Em breve (em análise no Google)';
-      chromeBtn.classList.add('off');
-      chromeBtn.removeAttribute('href');
-      var tag = document.getElementById('chrome-tag');
-      tag.textContent = 'Em breve';
-      tag.classList.add('wait');
-      document.getElementById('chrome-desc').innerHTML = 'Aguardando aprovação da Chrome Web Store. Enquanto isso, use o <strong>Microsoft Edge</strong> (já vem no Windows).';
+      var b = $('btn-chrome');
+      b.textContent = 'Em breve';
+      b.classList.add('off');
+      b.removeAttribute('href');
+      $('chrome-tag').textContent = 'Em análise no Google';
+      $('chrome-desc').innerHTML = 'Aguardando aprovação da Chrome Web Store. Enquanto isso, use o <strong>Microsoft Edge</strong>, que já vem no Windows.';
     }
-    document.getElementById('version-note').textContent = 'Versão atual: ' + CONFIG.version;
 
-    var cta = document.getElementById('main-cta');
-    var note = document.getElementById('main-note');
+    var cta = $('main-cta'), note = $('main-note');
     if (isMobile) {
-      document.getElementById('mobile-notice').style.display = 'block';
-      cta.classList.add('disabled');
-      note.textContent = '';
+      $('mobile-notice').style.display = 'block';
+      cta.classList.add('off');
       return;
     }
     if (browser === 'edge') {
       cta.href = CONFIG.edgeUrl; cta.target = '_blank'; cta.rel = 'noopener';
-      cta.textContent = 'Obter no Microsoft Edge';
-      note.textContent = 'Você está usando o Edge. Na loja, clique em "Obter".';
-      document.getElementById('card-edge').classList.add('current');
+      cta.textContent = 'Obter no Edge';
+      note.textContent = 'Você está usando o Edge: na loja, clique em "Obter".';
+      $('card-edge').classList.add('current');
     } else if (browser === 'firefox') {
       cta.href = CONFIG.firefoxXpi;
       cta.textContent = 'Instalar no Firefox';
-      note.textContent = 'Você está usando o Firefox. Clique em "Continuar para instalação" e depois em "Adicionar".';
-      document.getElementById('card-firefox').classList.add('current');
+      note.textContent = 'Você está usando o Firefox: clique em "Continuar para instalação" e depois em "Adicionar".';
+      $('card-firefox').classList.add('current');
     } else if (browser === 'chrome') {
-      document.getElementById('card-chrome').classList.add('current');
+      $('card-chrome').classList.add('current');
       if (CONFIG.chromeUrl) {
         cta.href = CONFIG.chromeUrl; cta.target = '_blank'; cta.rel = 'noopener';
         cta.textContent = 'Usar no Chrome';
-        note.textContent = 'Você está usando o Chrome. Na loja, clique em "Usar no Chrome".';
+        note.textContent = 'Você está usando o Chrome: na loja, clique em "Usar no Chrome".';
       } else {
-        cta.textContent = 'Ver opções de instalação';
-        note.textContent = 'A versão para Chrome está em análise. Enquanto isso, use o Microsoft Edge ou o Firefox.';
+        note.textContent = 'A versão para Chrome está em análise. Enquanto isso, use o Edge ou o Firefox.';
       }
     }
   })();
