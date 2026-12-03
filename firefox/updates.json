@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "siaep-assistant@adrielson": {
+      "updates": [
+        {
+          "version": "0.13.2",
+          "update_link": "https://adrielson.github.io/siaep-assistant-instalador/firefox/siaep-assistant-0.13.2.xpi"
+        }
+      ]
+    }
+  }
+}
