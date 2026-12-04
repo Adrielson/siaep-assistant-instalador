@@ -267,10 +267,10 @@
     <h2 class="h2"><span class="k">O que ele faz</span><span class="g">por você</span></h2>
     <p class="sub">Um painel aparece nas telas do diário e faz, a partir da sua planilha, o que hoje é digitado um a um.</p>
     <div class="fgrid">
-      <div class="f"><div class="n">01</div><h3>Conteúdos</h3><p>Distribui as aulas pelos horários da turma, pula feriados e horários ocupados e não duplica aulas já cadastradas. Exclusão em massa com confirmação.</p></div>
-      <div class="f"><div class="n">02</div><h3>Avaliações</h3><p>Cadastra as avaliações do período, com a recuperação gerada pelo SIAEP, e desativa avaliações em massa.</p></div>
-      <div class="f"><div class="n">03</div><h3>Notas</h3><p>Associa as colunas da planilha às avaliações, confere aluno por aluno e lança na ordem certa.</p></div>
-      <div class="f"><div class="n">04</div><h3>Frequência</h3><p>Gera a planilha do mês com uma coluna por aula e os motivos de falta, e lança aula por aula.</p></div>
+      <div class="f"><div class="n">01</div><h3>Conteúdos</h3><p>Lança aulas conforme a grade horária, evita duplicidades e permite exclusões em massa.</p></div>
+      <div class="f"><div class="n">02</div><h3>Avaliações</h3><p>Cadastra avaliações e desativa registros em massa.</p></div>
+      <div class="f"><div class="n">03</div><h3>Notas</h3><p>Lança as notas dos alunos nas avaliações já cadastradas no SIAEP.</p></div>
+      <div class="f"><div class="n">04</div><h3>Frequência</h3><p>Gera planilhas mensais personalizadas e automatiza o lançamento das faltas e seus motivos.</p></div>
     </div>
     <div class="gallery">
       <figure><img src="img/01-conteudos-previa-validacao.jpg" alt="Prévia da planilha de conteúdos com erros e avisos por linha" width="1280" height="800"><figcaption><b>Confere</b> a planilha antes de qualquer lançamento.</figcaption></figure>
@@ -302,12 +302,11 @@
   <div class="wrap">
     <h2 class="h2" style="margin-top:0"><span class="k">Seguro</span><span class="g">e privado</span></h2>
     <ul class="tlist">
-      <li>Funciona só nas páginas do diário do SIAEP, com o seu próprio login.</li>
-      <li>Não pede nem guarda senhas.</li>
-      <li>Nenhum dado é enviado para fora do seu navegador.</li>
-      <li>Simulação antes de lançar e confirmação antes de gravar.</li>
-      <li>Confere cada gravação; em caso de dúvida, pausa e não repete sozinho.</li>
-      <li>Alunos identificados pelo código do SIAEP, nunca pela posição na lista.</li>
+      <li><strong>Simulação:</strong> permite visualizar os lançamentos antes de executá-los.</li>
+      <li><strong>Confirmação e conferência:</strong> exige confirmação antes de lançar e verifica os dados após salvar.</li>
+      <li><strong>Prevenção de duplicidades:</strong> interrompe a operação quando há incerteza, sem repetir lançamentos automaticamente.</li>
+      <li><strong>Identificação segura:</strong> utiliza o código do aluno no SIAEP, evitando erros de identificação.</li>
+      <li><strong>Privacidade:</strong> funciona só nas páginas do diário do SIAEP, com o seu próprio login; não pede senhas e nenhum dado sai do seu navegador.</li>
     </ul>
     <a class="pill" href="privacidade.html">Política de privacidade</a>
   </div>
@@ -356,7 +355,7 @@
       b.classList.add('off');
       b.removeAttribute('href');
       $('chrome-tag').textContent = 'Em análise no Google';
-      $('chrome-desc').innerHTML = 'Aguardando aprovação da Chrome Web Store. Enquanto isso, use o <strong>Microsoft Edge</strong>, que já vem no Windows.';
+      $('chrome-desc').innerHTML = 'Aguardando aprovação da Chrome Web Store. Enquanto isso, use o <strong>Microsoft Edge</strong> ou o <strong>Mozilla Firefox</strong>.';
     }
 
     var cta = $('main-cta'), note = $('main-note');
