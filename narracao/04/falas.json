@@ -1,0 +1,58 @@
+{
+ "video": "04_avaliacoes-cadastrar",
+ "titulo": "Cadastrar avaliações com o SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai aprender a cadastrar as avaliações do período no SIAEP com o SIAEP Turbo, cada uma já com a sua recuperação."
+  },
+  {
+   "n": 2,
+   "texto": "Entre no SIAEP, abra a tela Avaliações e escolha a turma. No painel, abra a aba Avaliações."
+  },
+  {
+   "n": 3,
+   "texto": "No passo um, clique em Baixar modelo. A planilha já vem com listas suspensas, com as disciplinas da turma, os períodos e os instrumentos avaliativos do SIAEP."
+  },
+  {
+   "n": 4,
+   "texto": "Cada linha é uma avaliação: disciplina, período, instrumento, descrição, data da avaliação e data da recuperação. O modelo vem com exemplos. Apague os exemplos e escreva as suas avaliações."
+  },
+  {
+   "n": 5,
+   "texto": "Para cadastrar a mesma avaliação em todas as disciplinas, como a eletiva, escreva TODAS no lugar da disciplina. A recuperação é obrigatória, e precisa ser na mesma data da avaliação ou depois."
+  },
+  {
+   "n": 6,
+   "texto": "Salve a planilha. De volta ao SIAEP, no passo dois, clique em Selecionar arquivo e escolha a planilha preenchida."
+  },
+  {
+   "n": 7,
+   "texto": "Na prévia, o SIAEP Turbo confere cada linha, como datas e instrumentos, e mostra se há algum problema."
+  },
+  {
+   "n": 8,
+   "texto": "No passo três, clique em Ler avaliações da turma. O SIAEP Turbo confere o que já está cadastrado: a linha TODAS vira uma avaliação para cada disciplina, e a eletiva de Governança, que já existe, não é cadastrada de novo."
+  },
+  {
+   "n": 9,
+   "texto": "Faça a simulação para conferir, sem gravar nada no SIAEP."
+  },
+  {
+   "n": 10,
+   "texto": "Depois, marque Lançamento real, clique em Lançar e confirme."
+  },
+  {
+   "n": 11,
+   "texto": "O SIAEP Turbo cadastra uma avaliação por vez e confere, na lista do SIAEP, a avaliação e a recuperação que o SIAEP cria junto."
+  },
+  {
+   "n": 12,
+   "texto": "Pronto: as avaliações estão no SIAEP, cada uma com a sua recuperação. Uma dica: o SIAEP só aceita avaliação em disciplina que já tenha pelo menos uma aula cadastrada. Por isso, lance os conteúdos antes."
+  },
+  {
+   "n": 13,
+   "texto": "No próximo vídeo, você vai ver como desativar avaliações em massa. Até lá!"
+  }
+ ]
+}
