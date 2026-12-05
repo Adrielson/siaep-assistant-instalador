@@ -1,0 +1,38 @@
+{
+ "video": "08_duvidas-comuns",
+ "titulo": "Dúvidas comuns",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai ver as dúvidas mais comuns no uso do SIAEP Turbo, e o que fazer em cada caso."
+  },
+  {
+   "n": 2,
+   "texto": "O painel não apareceu? Primeiro, confira se você está numa tela do diário do SIAEP: Aulas, Avaliações, Notas ou Frequência. Depois, recarregue a página. Se você fechou o painel, clique no botão SIAEP Turbo, no canto da tela, ou no ícone da extensão. No Firefox, clique no ícone de quebra-cabeça e permita a extensão sempre neste site."
+  },
+  {
+   "n": 3,
+   "texto": "A fila pausou com resultado incerto? Isso acontece quando o SIAEP não confirma que salvou. O SIAEP Turbo pausa para não lançar nada em dobro. Confira no SIAEP: se o registro está lá, clique em Conferi, foi salvo. Se não está, clique em Tentar novamente. Depois, clique em Retomar."
+  },
+  {
+   "n": 4,
+   "texto": "O SIAEP não respondeu? Geralmente é internet lenta ou instabilidade no SIAEP. Leia a mensagem da linha: quando ela diz que nada foi gravado, é só esperar um pouco e retomar. Se houver dúvida se gravou, a fila pausa, como no caso anterior."
+  },
+  {
+   "n": 5,
+   "texto": "Uma linha ficou bloqueada porque a disciplina não foi encontrada? O nome precisa ser igual ao do SIAEP. Em Conteúdos, o painel sugere o nome parecido, mas nunca troca sozinho. Para evitar isso, use os modelos e as planilhas geradas pelo painel, que já trazem os nomes certos."
+  },
+  {
+   "n": 6,
+   "texto": "O SIAEP recusou uma avaliação? Ele só aceita avaliação em disciplina que já tenha pelo menos uma aula cadastrada. Lance os conteúdos primeiro. E nas notas: uma nota que já está no SIAEP com outro valor é pulada e avisada. Para trocar, marque Substituir notas já lançadas."
+  },
+  {
+   "n": 7,
+   "texto": "Precisa de ajuda? Abra a aba Logs: ela registra tudo o que o SIAEP Turbo fez. Exporte o registro em planilha e envie junto com a sua dúvida."
+  },
+  {
+   "n": 8,
+   "texto": "E lembre: comece sempre pela simulação. Ela mostra tudo o que seria feito, sem alterar nada no SIAEP. Bom trabalho, e até a próxima!"
+  }
+ ]
+}

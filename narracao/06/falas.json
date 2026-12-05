@@ -1,0 +1,54 @@
+{
+ "video": "06_notas-gerar-e-lancar",
+ "titulo": "Lançar notas com o SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai aprender a lançar as notas no SIAEP com o SIAEP Turbo: gerar a planilha com os alunos da turma, preencher as notas e lançar tudo de uma vez."
+  },
+  {
+   "n": 2,
+   "texto": "Antes, as avaliações do período precisam estar cadastradas no SIAEP. Depois, abra a tela Notas da turma e, no painel, a aba Notas."
+  },
+  {
+   "n": 3,
+   "texto": "No passo um, escolha as disciplinas e o período. Se quiser, marque para trazer as notas que já estão no SIAEP. Depois, clique para gerar a planilha."
+  },
+  {
+   "n": 4,
+   "texto": "A planilha tem uma aba para cada disciplina, com os alunos ativos da turma e uma coluna para cada avaliação cadastrada no SIAEP, com a recuperação logo depois. Alunos riscados ficam de fora, e as notas já lançadas vêm preenchidas."
+  },
+  {
+   "n": 5,
+   "texto": "Preencha as notas, de zero a dez. A recuperação é só para quem ficou abaixo de seis; deixe em branco para os outros. Depois, salve a planilha."
+  },
+  {
+   "n": 6,
+   "texto": "De volta ao SIAEP, no passo dois, selecione a planilha preenchida. O SIAEP Turbo escolhe a disciplina pela aba; se a planilha tiver várias abas, escolha a aba que você vai lançar."
+  },
+  {
+   "n": 7,
+   "texto": "Agora clique em Ler avaliações e alunos. Cada coluna da planilha é associada à avaliação do SIAEP com o mesmo nome, e você pode mudar a associação, se precisar."
+  },
+  {
+   "n": 8,
+   "texto": "Embaixo aparece o que será lançado em cada avaliação. Os alunos são encontrados pelo nome, e uma nota que já está no SIAEP com outro valor é pulada e avisada. Para trocar, marque Substituir notas já lançadas."
+  },
+  {
+   "n": 9,
+   "texto": "Faça a simulação para conferir, sem gravar nada."
+  },
+  {
+   "n": 10,
+   "texto": "Depois, marque Lançamento real, clique em Lançar e confirme. A avaliação sempre é lançada antes da recuperação, porque o SIAEP só libera a recuperação para quem ficou abaixo de seis."
+  },
+  {
+   "n": 11,
+   "texto": "Depois de salvar cada avaliação, o SIAEP Turbo lê a tela de novo e confere nota por nota."
+  },
+  {
+   "n": 12,
+   "texto": "Pronto: as notas estão no SIAEP. No próximo vídeo, você vai ver como lançar a frequência. Até lá!"
+  }
+ ]
+}

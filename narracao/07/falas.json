@@ -1,0 +1,54 @@
+{
+ "video": "07_frequencia-gerar-e-lancar",
+ "titulo": "Lançar a frequência com o SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai aprender a lançar a frequência no SIAEP com o SIAEP Turbo: gerar a planilha do mês, marcar as faltas e lançar aula por aula."
+  },
+  {
+   "n": 2,
+   "texto": "As aulas precisam estar cadastradas no SIAEP, com os conteúdos. Abra a tela Aulas da turma e, no painel, a aba Frequência. No passo um, clique em Ler grade horária."
+  },
+  {
+   "n": 3,
+   "texto": "Depois, abra a frequência de uma aula da disciplina, pelo link Frequência na lista de aulas, e clique em Ler alunos da aula aberta. Assim a planilha já vem com os alunos da turma."
+  },
+  {
+   "n": 4,
+   "texto": "Escolha o ano e os meses, e clique em Baixar planilha de frequência."
+  },
+  {
+   "n": 5,
+   "texto": "A planilha tem uma aba por mês e uma coluna para cada aula da grade, com o dia, o dia da semana e o horário. Os alunos ativos vêm com o código do SIAEP."
+  },
+  {
+   "n": 6,
+   "texto": "Marque F para falta sem justificativa, ou escolha o motivo na lista, como enfermidade. Quem esteve presente fica em branco. Depois, salve a planilha."
+  },
+  {
+   "n": 7,
+   "texto": "Volte para a tela Aulas da turma e, no passo dois, selecione a planilha preenchida."
+  },
+  {
+   "n": 8,
+   "texto": "Clique em Ler aulas cadastradas e escolha o período. O plano mostra cada aula e as faltas que serão marcadas. Aulas sem nenhuma falta também são salvas, como todos presentes. Confira se é isso mesmo."
+  },
+  {
+   "n": 9,
+   "texto": "Faça a simulação para conferir, sem gravar nada."
+  },
+  {
+   "n": 10,
+   "texto": "Depois, marque Lançamento real, clique em Lançar e confirme."
+  },
+  {
+   "n": 11,
+   "texto": "Agora, o SIAEP Turbo abre cada aula pelo link Frequência, marca as faltas, salva e confere aluno por aluno. A página troca a cada aula: espere terminar sem mexer na tela."
+  },
+  {
+   "n": 12,
+   "texto": "Pronto: a frequência das aulas está no SIAEP. No próximo vídeo, veja as dúvidas mais comuns. Até lá!"
+  }
+ ]
+}
