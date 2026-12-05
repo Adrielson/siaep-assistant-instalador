@@ -151,12 +151,37 @@
   footer .pix p { font-size: 13px; margin: 0 0 4px; }
   footer .pix code { font-size: 11.5px; margin-bottom: 6px; }
 
+
+  /* VÍDEOS */
+  .videos-sec { background: var(--ink); color: #f2f3f0; padding: 90px 0 100px; position: relative; overflow: hidden; }
+  .videos-sec::before { content: ""; position: absolute; inset: 0; background: var(--grain); opacity: .35; mix-blend-mode: screen; pointer-events: none; }
+  .videos-sec .h2 .k { color: #f2f3f0; }
+  .videos-sec .h2 .g { color: var(--green-hi); }
+  .videos-sec .sub { color: #c9d0cc; }
+  .vgrid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 28px; position: relative; z-index: 1; align-items: start; }
+  .player { background: #000; border: 2px solid #3a433e; border-radius: 14px; overflow: hidden; }
+  .player video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; }
+  .player .cap { padding: 14px 18px; background: #1c2420; }
+  .player .cap b { display: block; text-transform: uppercase; font-weight: 900; font-size: 19px; color: var(--green-hi); }
+  .player .cap span { font-size: 15px; color: #c9d0cc; }
+  .vlist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .vlist button { width: 100%; display: flex; gap: 14px; align-items: center; text-align: left; background: rgba(255,255,255,.03); color: #f2f3f0; border: 2px solid #3a433e; border-radius: 12px; padding: 8px 12px 8px 8px; cursor: pointer; font: inherit; }
+  .vlist button:hover { border-color: var(--green-hi); }
+  .vlist button.on { border-color: var(--green-hi); box-shadow: 0 0 0 3px rgba(47,179,119,.2); }
+  .vlist img { width: 112px; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px; flex: none; }
+  .vlist .n { font-weight: 900; color: var(--green-hi); font-size: 14px; letter-spacing: 1px; }
+  .vlist .t { display: block; font-weight: 800; font-size: 15.5px; line-height: 1.25; }
+  .vlist .d { font-size: 13px; color: #a9b3ad; }
+  .vlist li.soon > div { display: flex; gap: 14px; align-items: center; border: 2px dashed #3a433e; border-radius: 12px; padding: 10px 12px; color: #8d9891; font-size: 15px; }
+  .vlist li.soon .n { color: #8d9891; }
+  .vnote { font-size: 14px; color: #a9b3ad; margin-top: 18px; position: relative; z-index: 1; }
+
   .mobile-notice { display: none; background: #fff7e0; border: 2px solid var(--ink); border-radius: 12px; padding: 12px 16px; margin-top: 18px; font-size: 15px; max-width: 470px; }
 
   @media (max-width: 980px) {
     nav, .version { display: none; }
     .hero { padding: 0 0 120px; min-height: 0; }
-    .hero .grid, .browsers, .fgrid, .gallery, .steps, .tlist { grid-template-columns: 1fr; }
+    .hero .grid, .browsers, .fgrid, .gallery, .steps, .tlist, .vgrid { grid-template-columns: 1fr; }
     .hero .grid { margin-top: 36px; }
     .hero h1 .l1 { font-size: 40px; }
     .hero h1 .l2 { font-size: 62px; letter-spacing: -1px; }
@@ -203,6 +228,7 @@
         <a class="on" href="#inicio">Início</a>
         <a href="#instalar">Instalar</a>
         <a href="#recursos">Recursos</a>
+        <a href="#videos">Vídeos</a>
         <a href="privacidade.html">Privacidade</a>
       </nav>
       <div class="version" id="version-top"></div>
@@ -215,7 +241,7 @@
       <p>Conteúdos, avaliações, notas e frequência lançados a partir das suas planilhas. A extensão confere tudo, mostra uma simulação e só grava depois da sua confirmação.</p>
       <div class="ctas">
         <a class="pill" id="main-cta" href="#instalar">Instalar</a>
-        <a class="pill" href="#recursos">Como funciona</a>
+        <a class="pill" href="#videos">Ver vídeos</a>
       </div>
       <div class="note" id="main-note"></div>
       <div class="pix">
@@ -314,6 +340,22 @@
   </div>
 </section>
 
+<!-- VÍDEOS — para adicionar um vídeo, acrescente um item em VIDEOS (no script, no fim da página) -->
+<section class="videos-sec on-dark" id="videos">
+  <div class="wrap">
+    <h2 class="h2" style="margin-top:0"><span class="k">Aprenda</span><span class="g">em vídeo</span></h2>
+    <p class="sub">Um vídeo curto para cada função, do começo ao fim. Clique na lista para trocar de vídeo.</p>
+    <div class="vgrid">
+      <div class="player">
+        <video id="vplayer" controls preload="none" playsinline></video>
+        <div class="cap"><b id="vtitle"></b><span id="vdesc"></span></div>
+      </div>
+      <ul class="vlist" id="vlist"></ul>
+    </div>
+    <p class="vnote">Gravados numa demonstração com turma e alunos fictícios. Narração gerada por inteligência artificial; legendas disponíveis no botão CC do vídeo.</p>
+  </div>
+</section>
+
 <!-- PRIMEIROS PASSOS -->
 <section class="steps-sec" id="depois">
   <svg class="dots" style="right:5%;top:40px;width:160px;height:120px" viewBox="0 0 200 150" aria-hidden="true" fill="#1f8a5b">
@@ -369,6 +411,57 @@
 </footer>
 
 <script>
+  // Vídeos tutoriais: um item por vídeo (arquivo em videos/, capa em img/videos/). Itens sem "arquivo" aparecem como "em breve".
+  var VIDEOS = [
+    { n: '01', titulo: 'Conhecendo o painel', desc: 'Onde o painel aparece, como mover, minimizar e reabrir, e para que serve cada aba.', dur: '2:26', arquivo: '01_conhecendo-o-painel' },
+    { n: '02', titulo: 'Conteúdos: gerar a planilha e lançar', desc: 'Gerar a planilha com as aulas da turma, preencher os temas e lançar tudo de uma vez.', dur: '3:25', arquivo: '02_conteudos-gerar-e-lancar' },
+    { n: '03', titulo: 'Conteúdos: excluir aulas em massa', desc: 'Corrigir um lançamento errado sem abrir aula por aula.', dur: '1:52', arquivo: '03_conteudos-excluir-aulas' },
+    { n: '04', titulo: 'Avaliações: cadastrar', desc: 'Todas as avaliações do período de uma vez, cada uma com a sua recuperação.', dur: '2:10', arquivo: '04_avaliacoes-cadastrar' },
+    { n: '05', titulo: 'Avaliações: desativar em massa' },
+    { n: '06', titulo: 'Notas: gerar a planilha e lançar' },
+    { n: '07', titulo: 'Frequência: gerar a planilha e lançar' },
+    { n: '08', titulo: 'Dúvidas comuns' }
+  ];
+  (function () {
+    var list = document.getElementById('vlist'), player = document.getElementById('vplayer');
+    if (!list || !player) return;
+    function show(v, play) {
+      player.pause();
+      player.innerHTML = '';
+      player.poster = 'img/videos/' + v.n + '.jpg';
+      var src = document.createElement('source'); src.src = 'videos/' + v.arquivo + '.mp4'; src.type = 'video/mp4';
+      var tr = document.createElement('track'); tr.kind = 'captions'; tr.srclang = 'pt'; tr.label = 'Português'; tr.src = 'videos/' + v.arquivo + '.vtt';
+      player.appendChild(src); player.appendChild(tr);
+      player.load();
+      document.getElementById('vtitle').textContent = v.n + ' · ' + v.titulo;
+      document.getElementById('vdesc').textContent = v.desc || '';
+      [].forEach.call(list.querySelectorAll('button'), function (b) { b.classList.toggle('on', b.dataset.n === v.n); });
+      if (play) player.play().catch(function () {});
+    }
+    var first = null;
+    VIDEOS.forEach(function (v) {
+      var li = document.createElement('li');
+      if (v.arquivo) {
+        var b = document.createElement('button'); b.type = 'button'; b.dataset.n = v.n;
+        b.innerHTML = '<img alt="" loading="lazy"><div><span class="n"></span><span class="t"></span><span class="d"></span></div>';
+        b.querySelector('img').src = 'img/videos/' + v.n + '.jpg';
+        b.querySelector('.n').textContent = 'VÍDEO ' + v.n;
+        b.querySelector('.t').textContent = v.titulo;
+        b.querySelector('.d').textContent = v.dur || '';
+        b.onclick = function () { show(v, true); };
+        li.appendChild(b);
+        if (!first) first = v;
+      } else {
+        li.className = 'soon';
+        li.innerHTML = '<div><span class="n"></span><span></span></div>';
+        li.querySelector('.n').textContent = v.n;
+        li.querySelector('span:last-child').textContent = v.titulo + ' · em breve';
+      }
+      list.appendChild(li);
+    });
+    if (first) show(first, false);
+  })();
+
   // Configuração: atualize aqui quando mudar algum link ou versão.
   var CONFIG = {
     version: '0.14.0',
