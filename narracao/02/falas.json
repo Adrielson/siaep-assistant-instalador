@@ -1,0 +1,82 @@
+{
+ "video": "02_conteudos-gerar-e-lancar",
+ "titulo": "Lançar conteúdos com o SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai aprender a lançar os conteúdos das suas aulas no SIAEP com o SIAEP Turbo: gerar a planilha com as aulas da turma, preencher os temas e lançar tudo de uma vez."
+  },
+  {
+   "n": 2,
+   "texto": "Primeiro, entre no SIAEP, abra a tela Aulas e escolha a turma. O painel do SIAEP Turbo aparece por cima da página. As telas deste vídeo são uma demonstração, com dados fictícios."
+  },
+  {
+   "n": 3,
+   "texto": "Na aba Conteúdos, o passo um tem duas opções: baixar um modelo, ou gerar a planilha com as aulas da turma. A segunda é a recomendada, porque o SIAEP Turbo já calcula quantas aulas você tem."
+  },
+  {
+   "n": 4,
+   "texto": "Clique em Gerar com as aulas da turma."
+  },
+  {
+   "n": 5,
+   "texto": "Agora clique em Ler grade e aulas. O SIAEP Turbo lê os horários da turma e as aulas que já estão cadastradas. Nada é gravado no SIAEP nesse momento."
+  },
+  {
+   "n": 6,
+   "texto": "Marque o período que você vai lançar, por exemplo o terceiro, e informe a data de início e a data de fim."
+  },
+  {
+   "n": 7,
+   "texto": "Logo abaixo aparecem as disciplinas da turma, com a quantidade de aulas de cada uma. Desmarque as que você não quer lançar agora."
+  },
+  {
+   "n": 8,
+   "texto": "Se tiver algum dia sem aula, como um evento da escola, adicione aqui. Os feriados nacionais e do Maranhão já são pulados automaticamente."
+  },
+  {
+   "n": 9,
+   "texto": "Confira o resumo e clique em Baixar planilha."
+  },
+  {
+   "n": 10,
+   "texto": "Abra a planilha. Ela já vem com uma linha para cada aula, na ordem. A data aparece só na primeira aula de cada disciplina, e as aulas que já estão no SIAEP vêm com o tema preenchido. A última coluna mostra o dia e o horário de cada linha, só como referência."
+  },
+  {
+   "n": 11,
+   "texto": "Agora escreva o tema de cada aula. Quando duas aulas seguidas tiverem o mesmo conteúdo, repita o tema nas duas linhas. A descrição é opcional: se ficar vazia, o SIAEP Turbo usa o tema. Preencha todas as linhas e salve a planilha."
+  },
+  {
+   "n": 12,
+   "texto": "De volta ao SIAEP, no passo dois, clique em Selecionar arquivo e escolha a planilha preenchida. Se preferir, é só arrastar o arquivo para essa área."
+  },
+  {
+   "n": 13,
+   "texto": "O SIAEP Turbo mostra a prévia e confere cada linha. Se alguma tiver problema, como um tema longo demais ou uma disciplina escrita diferente do SIAEP, ela aparece marcada, com a explicação."
+  },
+  {
+   "n": 14,
+   "texto": "No passo três, clique em Ler horários da turma. O SIAEP Turbo calcula a data e o horário de cada aula, pulando os feriados. As aulas que já estão no SIAEP aparecem em cinza e não são lançadas de novo."
+  },
+  {
+   "n": 15,
+   "texto": "Antes de gravar, você pode fazer uma simulação: ela mostra o que seria preenchido em cada aula, sem alterar nada."
+  },
+  {
+   "n": 16,
+   "texto": "Estando tudo certo, marque Lançamento real, clique em Lançar e confirme."
+  },
+  {
+   "n": 17,
+   "texto": "Agora é só acompanhar. Cada aula é cadastrada e depois conferida na própria lista do SIAEP. Se precisar, você pode pausar e retomar a qualquer momento."
+  },
+  {
+   "n": 18,
+   "texto": "Pronto! As aulas já estão no SIAEP. Se alguma linha der erro, a fila mostra o motivo, e a aba Logs guarda o registro de tudo o que foi feito."
+  },
+  {
+   "n": 19,
+   "texto": "Lançou alguma coisa errada? No vídeo sobre excluir aulas em massa, você vê como corrigir. Para instalar o SIAEP Turbo, o link está na descrição. Até o próximo vídeo!"
+  }
+ ]
+}
