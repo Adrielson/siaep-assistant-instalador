@@ -1,0 +1,46 @@
+{
+ "video": "05_avaliacoes-desativar",
+ "titulo": "Desativar avaliações em massa",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai ver como desativar várias avaliações de uma vez com o SIAEP Turbo."
+  },
+  {
+   "n": 2,
+   "texto": "No SIAEP, uma avaliação não é excluída: ela é desativada, e a recuperação dela vai junto. E isso é feito uma por uma. Neste exemplo, a eletiva foi cadastrada por engano em duas disciplinas."
+  },
+  {
+   "n": 3,
+   "texto": "Abra a tela Avaliações da turma. No painel, na aba Avaliações, clique em Desativar e depois em Ler avaliações ativas."
+  },
+  {
+   "n": 4,
+   "texto": "O painel lista as avaliações do período que estão ativas, cada uma com a sua recuperação ao lado."
+  },
+  {
+   "n": 5,
+   "texto": "Filtre por disciplina, período ou parte da descrição. Aqui, a descrição contém eletiva. Depois, clique em Selecionar filtradas: as duas eletivas ficam marcadas."
+  },
+  {
+   "n": 6,
+   "texto": "Faça a simulação: ela mostra o que seria desativado, sem alterar nada."
+  },
+  {
+   "n": 7,
+   "texto": "Para desativar de verdade, marque Desativação real, clique em Desativar e digite a quantidade de avaliações para confirmar."
+  },
+  {
+   "n": 8,
+   "texto": "O SIAEP Turbo abre cada avaliação, confere se é mesmo a certa, e só então desativa. Depois, confirma que ela e a recuperação saíram da lista."
+  },
+  {
+   "n": 9,
+   "texto": "Pronto. Se precisar desfazer, é pelo próprio SIAEP: na lista de avaliações, marque Desativados, clique em Localizar, e depois em Ativar."
+  },
+  {
+   "n": 10,
+   "texto": "No próximo vídeo, você vai ver como lançar as notas dos alunos. Até lá!"
+  }
+ ]
+}
