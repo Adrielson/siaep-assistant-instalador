@@ -1,0 +1,245 @@
+1
+00:00:00,050 --> 00:00:04,865
+Neste vídeo, você vai aprender a lançar os
+conteúdos das suas aulas no SIAEP com o
+
+2
+00:00:04,915 --> 00:00:05,577
+SIAEP Turbo:
+
+3
+00:00:05,627 --> 00:00:10,560
+gerar a planilha com as aulas da turma,
+preencher os temas e lançar tudo de uma vez.
+
+4
+00:00:10,999 --> 00:00:15,277
+Primeiro, entre no SIAEP, abra
+a tela Aulas e escolha a turma.
+
+5
+00:00:15,327 --> 00:00:18,838
+O painel do SIAEP Turbo
+aparece por cima da página.
+
+6
+00:00:18,888 --> 00:00:23,237
+As telas deste vídeo são uma
+demonstração, com dados fictícios.
+
+7
+00:00:23,677 --> 00:00:26,630
+Na aba Conteúdos, o passo um tem duas opções:
+
+8
+00:00:26,680 --> 00:00:30,635
+baixar um modelo, ou gerar a
+planilha com as aulas da turma.
+
+9
+00:00:30,685 --> 00:00:36,107
+A segunda é a recomendada, porque o SIAEP
+Turbo já calcula quantas aulas você tem.
+
+10
+00:00:36,548 --> 00:00:38,994
+Clique em Gerar com as aulas da turma.
+
+11
+00:00:39,280 --> 00:00:41,622
+Agora clique em Ler grade e aulas.
+
+12
+00:00:41,672 --> 00:00:46,828
+O SIAEP Turbo lê os horários da turma
+e as aulas que já estão cadastradas.
+
+13
+00:00:46,878 --> 00:00:49,502
+Nada é gravado no SIAEP nesse momento.
+
+14
+00:00:49,940 --> 00:00:53,508
+Marque o período que você vai
+lançar, por exemplo o terceiro,
+
+15
+00:00:53,558 --> 00:00:56,058
+e informe a data de início e a data de fim.
+
+16
+00:00:56,497 --> 00:01:01,660
+Logo abaixo aparecem as disciplinas da turma,
+com a quantidade de aulas de cada uma.
+
+17
+00:01:01,710 --> 00:01:04,391
+Desmarque as que você não quer lançar agora.
+
+18
+00:01:04,830 --> 00:01:09,346
+Se tiver algum dia sem aula, como
+um evento da escola, adicione aqui.
+
+19
+00:01:09,396 --> 00:01:13,780
+Os feriados nacionais e do Maranhão
+já são pulados automaticamente.
+
+20
+00:01:14,231 --> 00:01:17,421
+Confira o resumo e clique em Baixar planilha.
+
+21
+00:01:19,314 --> 00:01:20,282
+Abra a planilha.
+
+22
+00:01:20,332 --> 00:01:23,461
+Ela já vem com uma linha
+para cada aula, na ordem.
+
+23
+00:01:23,511 --> 00:01:26,895
+A data aparece só na primeira
+aula de cada disciplina,
+
+24
+00:01:26,945 --> 00:01:30,647
+e as aulas que já estão no
+SIAEP vêm com o tema preenchido.
+
+25
+00:01:30,697 --> 00:01:35,416
+A última coluna mostra o dia e o horário
+de cada linha, só como referência.
+
+26
+00:01:35,861 --> 00:01:38,208
+Agora escreva o tema de cada aula.
+
+27
+00:01:38,258 --> 00:01:44,060
+Quando duas aulas seguidas tiverem o mesmo
+conteúdo, repita o tema nas duas linhas.
+
+28
+00:01:44,110 --> 00:01:45,682
+A descrição é opcional:
+
+29
+00:01:45,732 --> 00:01:48,573
+se ficar vazia, o SIAEP Turbo usa o tema.
+
+30
+00:01:48,623 --> 00:01:51,675
+Preencha todas as linhas e salve a planilha.
+
+31
+00:01:52,114 --> 00:01:57,440
+De volta ao SIAEP, no passo dois, clique
+em Selecionar arquivo e escolha a planilha
+
+32
+00:01:57,490 --> 00:01:58,152
+preenchida.
+
+33
+00:01:58,202 --> 00:02:01,520
+Se preferir, é só arrastar
+o arquivo para essa área.
+
+34
+00:02:01,959 --> 00:02:05,213
+O SIAEP Turbo mostra a
+prévia e confere cada linha.
+
+35
+00:02:05,263 --> 00:02:10,200
+Se alguma tiver problema, como um tema
+longo demais ou uma disciplina escrita
+
+36
+00:02:10,250 --> 00:02:13,957
+diferente do SIAEP, ela aparece
+marcada, com a explicação.
+
+37
+00:02:14,407 --> 00:02:17,427
+No passo três, clique em
+Ler horários da turma.
+
+38
+00:02:17,477 --> 00:02:22,327
+O SIAEP Turbo calcula a data e o horário
+de cada aula, pulando os feriados.
+
+39
+00:02:22,377 --> 00:02:27,293
+As aulas que já estão no SIAEP aparecem
+em cinza e não são lançadas de novo.
+
+40
+00:02:27,742 --> 00:02:30,602
+Antes de gravar, você
+pode fazer uma simulação:
+
+41
+00:02:30,652 --> 00:02:34,628
+ela mostra o que seria preenchido
+em cada aula, sem alterar nada.
+
+42
+00:02:45,403 --> 00:02:50,153
+Estando tudo certo, marque Lançamento
+real, clique em Lançar e confirme.
+
+43
+00:02:52,845 --> 00:02:54,323
+Agora é só acompanhar.
+
+44
+00:02:54,373 --> 00:02:59,043
+Cada aula é cadastrada e depois
+conferida na própria lista do SIAEP.
+
+45
+00:02:59,093 --> 00:03:03,139
+Se precisar, você pode pausar
+e retomar a qualquer momento.
+
+46
+00:03:03,577 --> 00:03:04,008
+Pronto!
+
+47
+00:03:04,058 --> 00:03:05,863
+As aulas já estão no SIAEP.
+
+48
+00:03:05,913 --> 00:03:09,229
+Se alguma linha der erro,
+a fila mostra o motivo,
+
+49
+00:03:09,279 --> 00:03:13,007
+e a aba Logs guarda o registro
+de tudo o que foi feito.
+
+50
+00:03:13,441 --> 00:03:15,291
+Lançou alguma coisa errada?
+
+51
+00:03:15,341 --> 00:03:19,584
+No vídeo sobre excluir aulas em
+massa, você vê como corrigir.
+
+52
+00:03:19,634 --> 00:03:23,384
+Para instalar o SIAEP Turbo,
+o link está na descrição.
+
+53
+00:03:23,434 --> 00:03:24,791
+Até o próximo vídeo!
