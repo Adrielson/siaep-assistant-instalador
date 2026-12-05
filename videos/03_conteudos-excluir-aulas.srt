@@ -1,0 +1,129 @@
+1
+00:00:00,178 --> 00:00:04,902
+Neste vídeo, você vai ver como excluir
+várias aulas de uma vez com o SIAEP Turbo,
+
+2
+00:00:04,952 --> 00:00:07,496
+para corrigir um lançamento que saiu errado.
+
+3
+00:00:07,934 --> 00:00:11,954
+No SIAEP, cada aula precisa ser
+aberta e excluída uma por vez.
+
+4
+00:00:12,004 --> 00:00:17,008
+Neste exemplo, as aulas de Governança
+do dia doze de agosto foram lançadas em
+
+5
+00:00:17,058 --> 00:00:19,764
+duplicidade, com o mesmo tema do dia sete.
+
+6
+00:00:22,129 --> 00:00:23,972
+Abra a tela Aulas da turma.
+
+7
+00:00:24,022 --> 00:00:29,158
+No painel, na aba Conteúdos, clique em
+Excluir aulas e depois em Ler aulas
+
+8
+00:00:29,208 --> 00:00:29,999
+cadastradas.
+
+9
+00:00:31,672 --> 00:00:37,203
+O painel lista todas as aulas da turma,
+de todas as páginas do SIAEP, com data,
+
+10
+00:00:37,253 --> 00:00:39,110
+horário, disciplina e tema.
+
+11
+00:00:39,554 --> 00:00:43,607
+Use os filtros para encontrar
+as aulas que você quer excluir:
+
+12
+00:00:43,657 --> 00:00:47,440
+disciplina, momento, parte do
+tema ou intervalo de datas.
+
+13
+00:00:47,490 --> 00:00:51,408
+Aqui, a disciplina é Governança,
+e a data é doze de agosto.
+
+14
+00:00:51,856 --> 00:00:53,894
+Clique em Selecionar filtradas.
+
+15
+00:00:53,944 --> 00:00:57,801
+Você também pode marcar ou
+desmarcar as aulas uma por uma.
+
+16
+00:00:57,851 --> 00:01:02,314
+E se as aulas erradas tiverem sido
+lançadas agora pelo SIAEP Turbo,
+
+17
+00:01:02,364 --> 00:01:05,750
+o botão Lançadas nesta
+sessão seleciona todas elas.
+
+18
+00:01:06,195 --> 00:01:08,150
+Primeiro, faça a simulação.
+
+19
+00:01:08,200 --> 00:01:12,457
+Ela mostra quais aulas seriam
+excluídas, sem excluir nada.
+
+20
+00:01:13,063 --> 00:01:17,340
+Para excluir de verdade, marque
+Exclusão real e clique em Excluir.
+
+21
+00:01:17,390 --> 00:01:21,797
+Por segurança, digite a quantidade
+de aulas selecionadas e confirme.
+
+22
+00:01:23,911 --> 00:01:29,361
+Antes de excluir, o SIAEP Turbo abre cada
+aula e confere se é mesmo a aula certa.
+
+23
+00:01:29,411 --> 00:01:32,621
+Depois, confirma que ela
+saiu da lista do SIAEP.
+
+24
+00:01:35,769 --> 00:01:36,214
+Pronto:
+
+25
+00:01:36,264 --> 00:01:38,693
+as aulas repetidas saíram do SIAEP.
+
+26
+00:01:38,743 --> 00:01:44,359
+Agora é só corrigir a planilha e lançar
+de novo pela aba Conteúdos, se precisar.
+
+27
+00:01:45,665 --> 00:01:50,596
+No próximo vídeo, você vai ver como
+cadastrar as avaliações do período.
+
+28
+00:01:50,646 --> 00:01:51,087
+Até lá!
