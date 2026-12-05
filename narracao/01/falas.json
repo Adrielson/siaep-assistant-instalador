@@ -1,0 +1,70 @@
+{
+ "video": "01_conhecendo-o-painel",
+ "titulo": "Conhecendo o painel do SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai conhecer o painel do SIAEP Turbo: onde ele aparece, como mover, minimizar e reabrir, e para que serve cada aba."
+  },
+  {
+   "n": 2,
+   "texto": "Depois de instalada, a extensão mostra o painel sozinha nas telas do diário de classe do SIAEP. Ele só funciona dentro do SIAEP, e as suas planilhas são lidas apenas no seu navegador. As telas deste vídeo são uma demonstração, com dados fictícios."
+  },
+  {
+   "n": 3,
+   "texto": "Para mudar o painel de lugar, clique na barra verde do título e arraste."
+  },
+  {
+   "n": 4,
+   "texto": "Para mudar o tamanho, puxe o canto de baixo, à direita."
+  },
+  {
+   "n": 5,
+   "texto": "O botão de traço minimiza o painel, deixando só a barra do título. Um clique duplo na barra também minimiza e expande o painel."
+  },
+  {
+   "n": 6,
+   "texto": "O xis esconde o painel. Para abrir de novo, clique no botão SIAEP Turbo, no canto da tela, ou no ícone da extensão, na barra do navegador."
+  },
+  {
+   "n": 7,
+   "texto": "Na parte de cima ficam as abas. Cada uma corresponde a uma tela do SIAEP. Em Conteúdos, você lança os temas das aulas a partir de uma planilha, e também pode excluir aulas em massa."
+  },
+  {
+   "n": 8,
+   "texto": "Em Avaliações, você cadastra as avaliações de cada período, já com a recuperação, e também pode desativar em massa."
+  },
+  {
+   "n": 9,
+   "texto": "Em Notas, o SIAEP Turbo gera a planilha com os alunos da turma e lança as notas de cada avaliação."
+  },
+  {
+   "n": 10,
+   "texto": "E em Frequência, você gera a planilha do mês e lança as faltas, aula por aula."
+  },
+  {
+   "n": 11,
+   "texto": "Em todas as abas, o caminho é o mesmo, em passos numerados: montar a planilha, importar, conferir a prévia e executar."
+  },
+  {
+   "n": 12,
+   "texto": "Antes de gravar qualquer coisa no SIAEP, você pode fazer uma simulação, que mostra o que seria feito sem alterar nada. E o lançamento real sempre pede a sua confirmação."
+  },
+  {
+   "n": 13,
+   "texto": "A aba Logs registra tudo o que o SIAEP Turbo fez, com o horário e a linha da planilha. Se precisar pedir ajuda, é só exportar esse registro."
+  },
+  {
+   "n": 14,
+   "texto": "O botão de ajustes, ao lado do traço, guarda as opções avançadas. No dia a dia, você não precisa delas: elas servem para investigar algum problema."
+  },
+  {
+   "n": 15,
+   "texto": "No rodapé, o link Apoie o projeto mostra a chave Pix, para quem quiser colaborar. É opcional, e só abre quando você clica."
+  },
+  {
+   "n": 16,
+   "texto": "Agora que você conhece o painel, veja os vídeos de cada função. O próximo mostra como lançar os conteúdos das aulas. Até lá!"
+  }
+ ]
+}

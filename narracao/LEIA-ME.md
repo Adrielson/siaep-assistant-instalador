@@ -11,6 +11,11 @@ python gerar_voz.py --amostras
 python gerar_voz.py 02/falas.json --voz pt-BR-AntonioNeural
 ```
 
+Cada vídeo tem a sua pasta (`01`, `02`, …). Voz usada na série: **pt-BR-ThalitaNeural**, por exemplo:
+`python gerar_voz.py 01/falas.json --voz pt-BR-ThalitaNeural`
+
+Se o Windows bloquear o `pip`, use `python -m pip install edge-tts`.
+
 1. Instala o gerador de voz.
 2. Cria `amostra-pt-BR-AntonioNeural.mp3`, `amostra-pt-BR-FranciscaNeural.mp3` e `amostra-pt-BR-ThalitaNeural.mp3`. Ouça e escolha.
 3. Gera `02/audio/001.mp3` … `019.mp3` com a voz escolhida (troque o nome depois de `--voz`).
