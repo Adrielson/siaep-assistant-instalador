@@ -12,5 +12,6 @@ Para o YouTube: envie o `.mp4` e, em Legendas → Português → "Com sincroniza
 | 05 | Avaliações: desativar em massa | `05_avaliacoes-desativar.mp4` + `.srt` |
 | 06 | Notas: gerar a planilha e lançar | `06_notas-gerar-e-lancar.mp4` + `.srt` |
 | 07 | Frequência: gerar a planilha e lançar | `07_frequencia-gerar-e-lancar.mp4` + `.srt` |
+| 08 | Dúvidas comuns | `08_duvidas-comuns.mp4` + `.srt` |
 
 Na página de instalação, os vídeos aparecem na seção "Aprenda em vídeo": cada um precisa do `.mp4`, do `.vtt` (legenda) e da capa `img/videos/NN.jpg`, e de um item na lista `VIDEOS` do `index.html`.
