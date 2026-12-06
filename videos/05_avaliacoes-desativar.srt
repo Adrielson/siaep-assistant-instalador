@@ -1,0 +1,112 @@
+1
+00:00:00,286 --> 00:00:05,509
+Neste vídeo, você vai ver como desativar
+várias avaliações de uma vez com o SIAEP
+
+2
+00:00:05,559 --> 00:00:05,900
+Turbo.
+
+3
+00:00:06,368 --> 00:00:09,010
+No SIAEP, uma avaliação não é excluída:
+
+4
+00:00:09,060 --> 00:00:12,393
+ela é desativada, e a
+recuperação dela vai junto.
+
+5
+00:00:12,443 --> 00:00:14,257
+E isso é feito uma por uma.
+
+6
+00:00:14,307 --> 00:00:19,158
+Neste exemplo, a eletiva foi cadastrada
+por engano em duas disciplinas.
+
+7
+00:00:19,618 --> 00:00:21,805
+Abra a tela Avaliações da turma.
+
+8
+00:00:21,855 --> 00:00:27,680
+No painel, na aba Avaliações, clique em
+Desativar e depois em Ler avaliações ativas.
+
+9
+00:00:29,444 --> 00:00:32,842
+O painel lista as avaliações
+do período que estão ativas,
+
+10
+00:00:32,892 --> 00:00:35,202
+cada uma com a sua recuperação ao lado.
+
+11
+00:00:35,653 --> 00:00:39,727
+Filtre por disciplina,
+período ou parte da descrição.
+
+12
+00:00:39,777 --> 00:00:42,295
+Aqui, a descrição contém eletiva.
+
+13
+00:00:42,345 --> 00:00:45,329
+Depois, clique em Selecionar filtradas:
+
+14
+00:00:45,379 --> 00:00:47,819
+as duas eletivas ficam marcadas.
+
+15
+00:00:48,287 --> 00:00:49,478
+Faça a simulação:
+
+16
+00:00:49,528 --> 00:00:53,277
+ela mostra o que seria
+desativado, sem alterar nada.
+
+17
+00:00:55,190 --> 00:00:58,270
+Para desativar de verdade,
+marque Desativação real,
+
+18
+00:00:58,320 --> 00:01:02,628
+clique em Desativar e digite a
+quantidade de avaliações para confirmar.
+
+19
+00:01:06,343 --> 00:01:11,669
+O SIAEP Turbo abre cada avaliação,
+confere se é a certa, e só então desativa.
+
+20
+00:01:11,719 --> 00:01:16,277
+Depois, confirma que ela junto com
+a recuperação, saíram da lista.
+
+21
+00:01:16,741 --> 00:01:17,169
+Pronto.
+
+22
+00:01:17,219 --> 00:01:20,103
+Se precisar desfazer, é pelo próprio SIAEP:
+
+23
+00:01:20,153 --> 00:01:25,835
+na lista de avaliações, marque Desativados,
+clique em Localizar, e depois em Ativar.
+
+24
+00:01:26,479 --> 00:01:31,116
+No próximo vídeo, você vai ver
+como lançar as notas dos alunos.
+
+25
+00:01:31,166 --> 00:01:31,637
+Até lá!
