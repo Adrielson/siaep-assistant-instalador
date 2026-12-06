@@ -1,0 +1,46 @@
+{
+ "video": "00_como-instalar",
+ "titulo": "Como instalar o SIAEP Turbo",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "Neste vídeo, você vai ver como instalar o SIAEP Turbo no Edge, no Chrome ou no Firefox. Leva menos de um minuto."
+  },
+  {
+   "n": 2,
+   "texto": "No computador, abra a página de instalação do SIAEP Turbo. O endereço está na descrição do vídeo. A extensão é gratuita e funciona no computador, não no celular."
+  },
+  {
+   "n": 3,
+   "texto": "No topo, o botão principal já leva direto ao seu navegador. Ou clique em Instalar, no menu, para ver as opções de cada navegador. Escolha o que você usa no dia a dia."
+  },
+  {
+   "n": 4,
+   "texto": "No Microsoft Edge, que já vem no Windows: clique em Abrir na loja do Edge. Na loja, clique em Obter, e confirme em Adicionar extensão."
+  },
+  {
+   "n": 5,
+   "texto": "No Google Chrome, e também no Brave e no Opera: clique em Abrir na Chrome Web Store, depois em Usar no Chrome, e confirme em Adicionar extensão."
+  },
+  {
+   "n": 6,
+   "texto": "No Firefox: clique em Instalar no Firefox. No aviso do navegador, clique em Continuar para instalação, e depois em Adicionar. Nos três navegadores, a extensão se atualiza sozinha."
+  },
+  {
+   "n": 7,
+   "texto": "Depois de instalar, entre no SIAEP normalmente, com o seu login, e abra o diário da turma: Aulas, Avaliações, Notas ou Frequência."
+  },
+  {
+   "n": 8,
+   "texto": "O painel do SIAEP Turbo aparece sozinho no canto da tela. O SIAEP Turbo não pede senha: ele usa a sessão que você já abriu no SIAEP, e nenhum dado sai do seu navegador."
+  },
+  {
+   "n": 9,
+   "texto": "Se o painel não aparecer, recarregue a página. No Firefox, clique no ícone de quebra-cabeça e permita a extensão sempre neste site."
+  },
+  {
+   "n": 10,
+   "texto": "Pronto! Agora assista aos outros vídeos para aprender a usar cada função. Comece pelo vídeo Conhecendo o painel."
+  }
+ ]
+}
