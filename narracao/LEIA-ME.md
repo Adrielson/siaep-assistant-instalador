@@ -24,3 +24,5 @@ Se o Windows bloquear o `pip`, use `python -m pip install edge-tts`.
 Depois, compacte a pasta `02/audio` e envie para o Claude montar o vídeo final.
 
 Se `python` não for reconhecido, tente `py` no lugar (ex.: `py gerar_voz.py --amostras`).
+
+Para refazer só algumas falas (ex.: a fala 8 do vídeo 07): `python gerar_voz.py 07/falas.json --voz pt-BR-ThalitaNeural --so 8` (várias: `--so 3,8`).
